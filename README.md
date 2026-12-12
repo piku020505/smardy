@@ -2,7 +2,7 @@
 
 **A Comprehensive ML & GenAI-Powered Document Analysis Platform**
 
-*Built by pravin*
+*Built by Pravin Kumar Mahato*
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://python.org)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.25.0-red.svg)](https://streamlit.io)
@@ -12,16 +12,16 @@
 
 ### 🚀 Overview
 
-Smart Document Analyzer is a cutting-edge document analysis platform that combines traditional Machine Learning techniques with modern Generative AI to provide comprehensive insights into text documents. This project showcases the integration of classical NLP methods with state-of-the-art language models to deliver a powerful, user-friendly document analysis tool.
+Smart Document Analyzer is a Streamlit app that reads an uploaded document and gives you a quick analysis: its likely category, sentiment, key terms, named entities and readability, plus a Q&A box that answers questions about the text. It combines classic NLP (scikit-learn, NLTK) with a language model for the Q&A part.
 
 ### 🎯 Project Highlights
 
 - **🤖 Dual AI Approach**: Combines traditional ML (scikit-learn, NLTK) with modern GenAI (OpenAI, Transformers)
-- **📊 Interactive Dashboard**: Beautiful Streamlit web interface with real-time visualizations
+- **📊 Interactive Dashboard**: Streamlit web interface with real-time visualizations
 - **🔍 Multi-Format Support**: PDF, DOCX, TXT, CSV, XLSX document processing
 - **💬 Intelligent Q&A**: Ask questions about your documents and get AI-powered answers
 - **📈 Advanced Analytics**: Sentiment analysis, document classification, readability assessment
-- **☁️ Scalable Architecture**: Docker support for easy deployment and scaling
+- **🐳 Docker**: Dockerfile and docker-compose for running it anywhere
 
 ## ✨ Key Features
 
@@ -353,7 +353,7 @@ This project demonstrates proficiency in:
 
 ## 🎓 Academic Context
 
-**Developer**: pravin  
+**Developer**: Pravin Kumar Mahato  
 **Purpose**: Demonstration of ML/AI skills  
 **Technologies**: Python, Streamlit, scikit-learn, OpenAI, Docker  
 **Focus Areas**: Natural Language Processing, Machine Learning, GenAI Integration  
@@ -373,14 +373,13 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Contact & Support
 
-**Developer**: pravin  
+**Developer**: Pravin Kumar Mahato  
 **Email**: kumar02pravin@gmail.com  
 **GitHub**: [github.com/piku020505](https://github.com/piku020505)  
 
 ### Support
 - **Issues**: Report bugs and request features via [GitHub Issues](https://github.com/piku020505/smardy/issues)
 - **Discussions**: Join the community discussion
-- **Documentation**: Comprehensive docs available in the `/docs` folder
 
 ---
 
